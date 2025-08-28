@@ -1,6 +1,6 @@
 # YouTube Downloader
 
-Petit script Python pour télécharger des vidéos YouTube en mp4 ou audio en mp3.
+Petit script Python pour télécharger des vidéos YouTube en mp3.
 
 ## Prérequis
 - Python 3.10+
